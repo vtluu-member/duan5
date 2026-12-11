@@ -1,4 +1,55 @@
-.menu {
+.head {
+  width: auto;
+  height: 100px;
+  border: 1px solid black;
+  background-image: url(image/banner.jpg);
+}
+.content {
+  width: auto;
+  height: 700px;
+  border: 1px solid black;
+}
+
+.menu_left {
+  float: left;
+  width: 20%;
+  height: 700px;
+  background-color: bisque;
+}
+.menu_right {
+  float: right;
+  height: 700px;
+  width: 80%;
+
+  background-color: aquamarine;
+}
+
+.footer {
+  width: auto;
+  height: 200px;
+  border: 1px solid black;
+  clear: both;
+}
+
+.menu_ngang li {
   display: inline;
   list-style: none;
+  color: red;
+  padding-left: 5px;
+}
+ul li a {
+  margin-left: 10px;
+  background-color: blue;
+  color: white;
+  border-radius: 4px 4px 0px 0px;
+  text-decoration: none;
+  font-size: 16px;
+}
+ul li a:hover {
+  color: blueviolet;
+}
+.menu_doc {
+  list-style: none;
+  color: red;
+  padding-left: 5px;
 }
